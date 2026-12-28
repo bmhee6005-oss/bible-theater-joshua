@@ -1,4 +1,4 @@
-# 말씀극장 — 여호수아 6장~ (그림·낭독 · 여호수아 6장 여리고 성 · 7장 아간과 아골 골짜기 · 8장 아이 성과 에발 산 제단 · 9장 기브온과의 화친 언약 · 10장 해와 달이 멈춘 날과 남부 가나안 · 11장 북부 가나안과 땅에 그친 전쟁 · 12장 요단 동편과 서편의 땅 요약 · 13장 아직 남은 땅과 요단 동편 지파들의 기업)
+# 말씀극장 — 여호수아 6장~ (그림·낭독 · 여호수아 6장 여리고 성 · 7장 아간과 아골 골짜기 · 8장 아이 성과 에발 산 제단 · 9장 기브온과의 화친 언약 · 10장 해와 달이 멈춘 날과 남부 가나안 · 11장 북부 가나안과 땅에 그친 전쟁 · 12장 요단 동편과 서편의 땅 요약 · 13장 아직 남은 땅과 요단 동편 지파들의 기업 · 14장 갈렙의 고백과 헤브론 기업 "이 산지를 내게 주소서")
 
 말씀극장 성경 앱의 **여호수아 6장부터** 올리는 그림과 낭독 파일만 모아 둔 저장소입니다.
 여호수아 1~5장은 `bmhee6005-oss/bible-theater-numbers` 저장소에 있고, 이 저장소는 그 뒤를 잇는 **여호수아 6장(27절)** 부터 담습니다.
@@ -10,6 +10,7 @@
 - **여호수아 11장(23절 · 북부 가나안과 땅에 그친 전쟁)** — 하솔 왕 야빈이 소식을 듣고 마돈·시므론·악삽 왕과 북방 산지, 긴네롯 남편 아라바, 평지, 서방 돌의 높은 곳에 있는 왕들과 동서편 여러 족속에게 사신을 보내어, 그들이 해변의 모래 같은 큰 무리와 말과 병거를 거느리고 메롬 물가에 함께 진을 치매, 여호와께서 여호수아에게 '그들을 인하여 두려워 말라'고 격려하시고, 여호수아가 모든 군사와 함께 메롬 물가로 가서 그 땅을 취하여 큰 시돈과 미스르봇 마임, 미스바 골짜기까지 이르고, 하솔을 취하되 여호와께서 모세에게 명하신 그대로 하나도 행치 아니한 것이 없었으며, 세일로 올라가는 할락산에서 헤르몬 산 아래 레바논 골짜기의 바알갓까지 온 땅을 취하여 이스라엘 지파의 구별을 따라 기업으로 주니 **그 땅에 전쟁이 그쳤더라**로 마치는 장입니다(무기·전투·말 힘줄 끊기·병거 불사름·유혈·사상자·시신·무덤은 그리지 않고 순화했습니다).
 - **여호수아 12장(24절 · 요단 동편과 서편의 땅 요약)** — 이스라엘 자손이 요단 저편(해 돋는 편) 아르논 골짜기에서 헤르몬 산까지의 동방 온 아라바에서 얻은 땅과 그 땅의 왕들(헤스본의 아모리 왕 시혼, 바산 왕 옥)을 돌아보고, 여호와의 종 모세가 그 땅을 르우벤·갓·므낫세 반 지파에게 기업으로 주었더라 회고합니다. 이어 요단 서편 곧 레바논 골짜기 바알갓에서 세일로 올라가는 할락산까지에서 여호수아와 이스라엘 자손이 가나안 땅을 취하여 그 지파에게 기업으로 나누어 준 뒤, 산지와 평지와 아라바와 경사지와 광야와 남방의 땅과 여리고·아이·예루살렘·헤브론·라기스·하솔·므깃도·디르사 등 서른한 왕의 성읍을 하나하나 평화롭게 이름하며 **"도합 삼십 일 왕이었더라"**로 마칩니다(무기·전투·유혈·사상자·시신·무덤·글자·지도 라벨·왕의 처형은 그리지 않고, 해돋이 아르논 골짜기·정오의 두 바다·황금빛 저녁 들판·마지막 24절의 온 땅을 바라보며 두 손 모아 감사하는 여호수아와 회중까지 절마다 다른 시간대와 풍경으로 순화했습니다).
 - **여호수아 13장(33절 · 아직 남은 땅과 요단 동편 지파들의 기업)** — 나이 많아 늙은 여호수아에게 여호와께서 이르시되 "너는 나이 많아 늙었고 얻을 땅의 남은 것은 매우 많도다" 하시며, 블레셋 사람의 온 지방과 그술 사람의 전경, 시홀 시내에서 에그론까지의 다섯 방백의 땅과 아위 사람의 땅, 가나안 온 땅과 시돈의 므아라·아벡, 그발 사람의 땅과 헤르몬 아래 바알갓에서 하맛까지의 레바논, 레바논에서 미스르봇마임까지의 산지와 시돈 사람의 땅을 보이시고, "너는 이 땅을 아홉 지파와 므낫세 반 지파에게 나누어 기업이 되게 하라" 하시는 장입니다. 이어 르우벤·갓·므낫세 반 지파가 모세에게 받은 요단 동편의 기업(아르논 골짜기의 아로엘·메드바·디본·헤스본·길르앗·바산·살르가)과 그술·마아갓 사람이 이스라엘 가운데 거함을 전하고, **"오직 레위 지파에게는 여호수아가 기업으로 준 것이 없었으니 이는 이스라엘 하나님 여호와께 드리는 화제물이 그 기업이 됨이라"** 하며, 르우벤(15~23절)·갓(24~28절)·므낫세 반 지파(29~31절)의 성읍과 촌락을 하나하나 평화롭게 세고, 마지막 33절에서 다시 **"이스라엘 하나님 여호와께서 그 기업이 되심이었더라"**로 마칩니다(무기·전투·유혈·사상자·시신·무덤·글자·지도 라벨·옛 왕과 발람의 죽음은 그리지 않고, 해돋이 언덕의 여호수아·요단 동편의 초원과 시내·성막과 언약궤 앞에서 찬양하는 레위인·각 지파 가족의 기쁨까지 절마다 다른 시간대와 풍경으로 순화했습니다).
+- **여호수아 14장(15절 · 갈렙의 고백과 헤브론 기업 "이 산지를 내게 주소서")** — 이스라엘 자손이 가나안 땅에서 취한 기업을 제사장 엘르아살과 눈의 아들 여호수아와 지파의 족장들이 분배하매, 여호와께서 모세에게 명하신 대로 제비를 뽑아 아홉 지파와 반 지파에게 주고, 두 지파와 반 지파는 모세가 요단 저편에서 주었으며 레위 자손에게는 기업을 주지 아니하여 오직 거할 성읍들과 가축과 재물을 둘 들만 주었고, 이스라엘 자손이 여호와께서 모세에게 명하신 것과 같이 행하여 그 땅을 나눈 장입니다. 이어 유다 자손이 길갈에 있는 여호수아에게 나아오고 그니스 사람 여분네의 아들 갈렙이 나아와, 마흔 살 때 가데스 바네아에서 정탐하고 성실한 대로 보고하였으며 형제들은 백성의 간담을 녹게 하였으나 **"나는 나의 하나님 여호와를 온전히 좇았으므로"** 모세가 맹세하여 **"네 발로 밟는 땅은 영영히 너와 네 자손의 기업이 되리라"** 하였고, 사십 오년 동안 생존케 하사 오늘날 팔십 오 세로되 **"모세가 나를 보내던 날과 같이 오늘날 오히려 강건하니 나의 힘이 그때나 이제나 일반이라"** 하며 **"그날에 여호와께서 말씀하신 이 산지를 내게 주소서 ... 여호와께서 혹시 나와 함께 하시면 내가 필경 여호와의 말씀하신대로 그들을 쫓아내리이다"** 하고 믿음으로 구하는 장입니다. 여호수아가 갈렙을 위하여 축복하고 헤브론을 그에게 주어 기업을 삼게 하매 헤브론이 갈렙의 기업이 되어 오늘날까지 이르렀으니, 마지막 15절에서 **"그 땅에 전쟁이 그쳤더라"**로 마칩니다(무기·전투·유혈·사상자·시신·무덤·글자·지도 라벨·아낙 사람 거인·견고한 성읍의 위협은 그리지 않고, 해돋이 성막 앞의 분배·글자 없는 매끈한 흰 조약돌 제비·두 손을 펼쳐 햇빛 비치는 웅장한 헤브론 산지를 바라보며 고백하는 백발의 갈렙·손을 얹어 축복하는 여호수아·올리브나무와 포도원이 가득한 평화로운 헤브론 산지와 온전한 안식까지 절마다 다른 시간대와 풍경으로 순화했습니다).
 
 앱 본체와 창세기 1~50장·시편 23편은 `bmhee6005-oss/bible-theater` 저장소에,
 출애굽기 1~40장은 `bmhee6005-oss/bible-theater-exodus` 저장소에,
@@ -21,18 +22,18 @@
 ```
 bible-theater-joshua/
 ├── adult/
-│   ├── images/   ← 어른용 그림 josh06_v1.jpg ~ josh06_v27.jpg (27장), josh07_v1.jpg ~ josh07_v26.jpg (26장), josh08_v1.jpg ~ josh08_v35.jpg (35장), josh09_v1.jpg ~ josh09_v27.jpg (27장), josh10_v1.jpg ~ josh10_v43.jpg (43장), josh11_v1.jpg ~ josh11_v23.jpg (23장), josh12_v1.jpg ~ josh12_v24.jpg (24장), josh13_v1.jpg ~ josh13_v33.jpg (33장)
-│   └── audio/    ← 어른용 낭독 josh06_v1.mp3 ~ josh06_v27.mp3 (27편), josh07_v1.mp3 ~ josh07_v26.mp3 (26편), josh08_v1.mp3 ~ josh08_v35.mp3 (35편), josh09_v1.mp3 ~ josh09_v27.mp3 (27편), josh10_v1.mp3 ~ josh10_v43.mp3 (43편), josh11_v1.mp3 ~ josh11_v23.mp3 (23편), josh12_v1.mp3 ~ josh12_v24.mp3 (24편), josh13_v1.mp3 ~ josh13_v33.mp3 (33편)
+│   ├── images/   ← 어른용 그림 josh06_v1.jpg ~ josh06_v27.jpg (27장), josh07_v1.jpg ~ josh07_v26.jpg (26장), josh08_v1.jpg ~ josh08_v35.jpg (35장), josh09_v1.jpg ~ josh09_v27.jpg (27장), josh10_v1.jpg ~ josh10_v43.jpg (43장), josh11_v1.jpg ~ josh11_v23.jpg (23장), josh12_v1.jpg ~ josh12_v24.jpg (24장), josh13_v1.jpg ~ josh13_v33.jpg (33장), josh14_v1.jpg ~ josh14_v15.jpg (15장)
+│   └── audio/    ← 어른용 낭독 josh06_v1.mp3 ~ josh06_v27.mp3 (27편), josh07_v1.mp3 ~ josh07_v26.mp3 (26편), josh08_v1.mp3 ~ josh08_v35.mp3 (35편), josh09_v1.mp3 ~ josh09_v27.mp3 (27편), josh10_v1.mp3 ~ josh10_v43.mp3 (43편), josh11_v1.mp3 ~ josh11_v23.mp3 (23편), josh12_v1.mp3 ~ josh12_v24.mp3 (24편), josh13_v1.mp3 ~ josh13_v33.mp3 (33편), josh14_v1.mp3 ~ josh14_v15.mp3 (15편)
 ├── kids/
-│   ├── images/   ← 어린이용 그림 josh06_v1.jpg ~ josh06_v27.jpg (27장), josh07_v1.jpg ~ josh07_v26.jpg (26장), josh08_v1.jpg ~ josh08_v35.jpg (35장), josh09_v1.jpg ~ josh09_v27.jpg (27장), josh10_v1.jpg ~ josh10_v43.jpg (43장), josh11_v1.jpg ~ josh11_v23.jpg (23장), josh12_v1.jpg ~ josh12_v24.jpg (24장), josh13_v1.jpg ~ josh13_v33.jpg (33장)
-│   └── audio/    ← 어린이용 낭독 josh06_v1.mp3 ~ josh06_v27.mp3 (27편), josh07_v1.mp3 ~ josh07_v26.mp3 (26편), josh08_v1.mp3 ~ josh08_v35.mp3 (35편), josh09_v1.mp3 ~ josh09_v27.mp3 (27편), josh10_v1.mp3 ~ josh10_v43.mp3 (43편), josh11_v1.mp3 ~ josh11_v23.mp3 (23편), josh12_v1.mp3 ~ josh12_v24.mp3 (24편), josh13_v1.mp3 ~ josh13_v33.mp3 (33편)
+│   ├── images/   ← 어린이용 그림 josh06_v1.jpg ~ josh06_v27.jpg (27장), josh07_v1.jpg ~ josh07_v26.jpg (26장), josh08_v1.jpg ~ josh08_v35.jpg (35장), josh09_v1.jpg ~ josh09_v27.jpg (27장), josh10_v1.jpg ~ josh10_v43.jpg (43장), josh11_v1.jpg ~ josh11_v23.jpg (23장), josh12_v1.jpg ~ josh12_v24.jpg (24장), josh13_v1.jpg ~ josh13_v33.jpg (33장), josh14_v1.jpg ~ josh14_v15.jpg (15장)
+│   └── audio/    ← 어린이용 낭독 josh06_v1.mp3 ~ josh06_v27.mp3 (27편), josh07_v1.mp3 ~ josh07_v26.mp3 (26편), josh08_v1.mp3 ~ josh08_v35.mp3 (35편), josh09_v1.mp3 ~ josh09_v27.mp3 (27편), josh10_v1.mp3 ~ josh10_v43.mp3 (43편), josh11_v1.mp3 ~ josh11_v23.mp3 (23편), josh12_v1.mp3 ~ josh12_v24.mp3 (24편), josh13_v1.mp3 ~ josh13_v33.mp3 (33편), josh14_v1.mp3 ~ josh14_v15.mp3 (15편)
 ├── .nojekyll     ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
 └── README.md     ← 이 안내문
 ```
 
-- 파일 이름 규칙: `josh06_v(절 번호).jpg` / `.mp3` = 여호수아 6장, `josh07_v(절 번호).jpg` / `.mp3` = 여호수아 7장, `josh08_v(절 번호).jpg` / `.mp3` = 여호수아 8장, `josh09_v(절 번호).jpg` / `.mp3` = 여호수아 9장, `josh10_v(절 번호).jpg` / `.mp3` = 여호수아 10장, `josh11_v(절 번호).jpg` / `.mp3` = 여호수아 11장, `josh12_v(절 번호).jpg` / `.mp3` = 여호수아 12장, `josh13_v(절 번호).jpg` / `.mp3` = 여호수아 13장
-  예) `josh10_v1.jpg` = 여호수아 10장 1절 그림, `josh11_v1.jpg` = 여호수아 11장 1절 그림, `josh11_v23.jpg` = 여호수아 11장 23절 그림, `josh12_v1.jpg` = 여호수아 12장 1절 그림, `josh12_v24.jpg` = 여호수아 12장 24절 그림, `josh13_v1.jpg` = 여호수아 13장 1절 그림, `josh13_v33.jpg` = 여호수아 13장 33절 그림
-- **여호수아 6장 27절 × 4종 = 108개** + **여호수아 7장 26절 × 4종 = 104개** + **여호수아 8장 35절 × 4종 = 140개** + **여호수아 9장 27절 × 4종 = 108개** + **여호수아 10장 43절 × 4종 = 172개** + **여호수아 11장 23절 × 4종 = 92개** + **여호수아 12장 24절 × 4종 = 96개** + **여호수아 13장 33절 × 4종 = 132개** = **952개 파일**
+- 파일 이름 규칙: `josh06_v(절 번호).jpg` / `.mp3` = 여호수아 6장, `josh07_v(절 번호).jpg` / `.mp3` = 여호수아 7장, `josh08_v(절 번호).jpg` / `.mp3` = 여호수아 8장, `josh09_v(절 번호).jpg` / `.mp3` = 여호수아 9장, `josh10_v(절 번호).jpg` / `.mp3` = 여호수아 10장, `josh11_v(절 번호).jpg` / `.mp3` = 여호수아 11장, `josh12_v(절 번호).jpg` / `.mp3` = 여호수아 12장, `josh13_v(절 번호).jpg` / `.mp3` = 여호수아 13장, `josh14_v(절 번호).jpg` / `.mp3` = 여호수아 14장
+  예) `josh10_v1.jpg` = 여호수아 10장 1절 그림, `josh11_v1.jpg` = 여호수아 11장 1절 그림, `josh11_v23.jpg` = 여호수아 11장 23절 그림, `josh12_v1.jpg` = 여호수아 12장 1절 그림, `josh12_v24.jpg` = 여호수아 12장 24절 그림, `josh13_v1.jpg` = 여호수아 13장 1절 그림, `josh13_v33.jpg` = 여호수아 13장 33절 그림, `josh14_v1.jpg` = 여호수아 14장 1절 그림, `josh14_v15.jpg` = 여호수아 14장 15절 그림
+- **여호수아 6장 27절 × 4종 = 108개** + **여호수아 7장 26절 × 4종 = 104개** + **여호수아 8장 35절 × 4종 = 140개** + **여호수아 9장 27절 × 4종 = 108개** + **여호수아 10장 43절 × 4종 = 172개** + **여호수아 11장 23절 × 4종 = 92개** + **여호수아 12장 24절 × 4종 = 96개** + **여호수아 13장 33절 × 4종 = 132개** + **여호수아 14장 15절 × 4종 = 60개** = **1012개 파일**
   - 여호수아 6장: 어른용 그림 27장 · 낭독 27편, 어린이용 그림 27장 · 낭독 27편
   - 여호수아 7장: 어른용 그림 26장 · 낭독 26편, 어린이용 그림 26장 · 낭독 26편
   - 여호수아 8장: 어른용 그림 35장 · 낭독 35편, 어린이용 그림 35장 · 낭독 35편
@@ -40,9 +41,11 @@ bible-theater-joshua/
   - 여호수아 10장: 어른용 그림 43장 · 낭독 43편, 어린이용 그림 43장 · 낭독 43편
   - 여호수아 11장: 어른용 그림 23장 · 낭독 23편, 어린이용 그림 23장 · 낭독 23편
   - 여호수아 12장: 어른용 그림 24장 · 낭독 24편, 어린이용 그림 24장 · 낭독 24편
+  - 여호수아 13장: 어른용 그림 33장 · 낭독 33편, 어린이용 그림 33장 · 낭독 33편
+  - 여호수아 14장: 어른용 그림 15장 · 낭독 15편, 어린이용 그림 15장 · 낭독 15편
 - 그림: 941×1672 JPEG (quality 72, optimize, progressive) · 낭독: MP3 64kbps 모노 24kHz
   - 어른용 낭독 `ko-KR-HyunsuMultilingualNeural` (-6%), 어린이용 `ko-KR-SunHiNeural` (-6%, +2Hz)
-- 전체 용량: 약 **147.9MB** (147,893,582바이트 — 그림 97.8MB + 낭독 50.1MB)
+- 전체 용량: 약 **157.3MB** (157,331,427바이트 — 그림 103.9MB + 낭독 53.4MB)
   - 여호수아 6장 약 16.8MB (그림 10.8MB + 낭독 6.0MB)
   - 여호수아 7장 약 17.2MB (그림 10.4MB + 낭독 6.9MB)
   - 여호수아 8장 약 22.3MB (그림 14.7MB + 낭독 7.6MB)
@@ -50,6 +53,8 @@ bible-theater-joshua/
   - 여호수아 10장 약 27.5MB (그림 17.9MB + 낭독 9.6MB)
   - 여호수아 11장 약 14.5MB (그림 9.2MB + 낭독 5.2MB)
   - 여호수아 12장 약 13.2MB (그림 9.8MB + 낭독 3.4MB)
+  - 여호수아 13장 약 19.0MB (그림 13.4MB + 낭독 5.6MB)
+  - 여호수아 14장 약 9.4MB (그림 6.2MB + 낭독 3.3MB)
 
 ## 인터넷 주소
 
@@ -57,15 +62,15 @@ GitHub Pages가 켜져 있어 아래 주소로 파일을 바로 부를 수 있�
 앱에서는 새 미디어 베이스 상수 `JOSH2_MEDIA` 로 이 저장소를 불러옵니다(여호수아 1~5장은 기존 `JOSH_MEDIA` = `bible-theater-numbers` 유지).
 
 ```
-https://bmhee6005-oss.github.io/bible-theater-joshua/adult/images/josh13_v1.jpg
-https://bmhee6005-oss.github.io/bible-theater-joshua/adult/audio/josh13_v1.mp3
-https://bmhee6005-oss.github.io/bible-theater-joshua/kids/images/josh13_v1.jpg
-https://bmhee6005-oss.github.io/bible-theater-joshua/kids/audio/josh13_v1.mp3
-https://bmhee6005-oss.github.io/bible-theater-joshua/adult/images/josh13_v33.jpg
-https://bmhee6005-oss.github.io/bible-theater-joshua/adult/audio/josh13_v33.mp3
-https://bmhee6005-oss.github.io/bible-theater-joshua/kids/images/josh13_v33.jpg
-https://bmhee6005-oss.github.io/bible-theater-joshua/kids/audio/josh13_v33.mp3
+https://bmhee6005-oss.github.io/bible-theater-joshua/adult/images/josh14_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-joshua/adult/audio/josh14_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-joshua/kids/images/josh14_v1.jpg
+https://bmhee6005-oss.github.io/bible-theater-joshua/kids/audio/josh14_v1.mp3
+https://bmhee6005-oss.github.io/bible-theater-joshua/adult/images/josh14_v15.jpg
+https://bmhee6005-oss.github.io/bible-theater-joshua/adult/audio/josh14_v15.mp3
+https://bmhee6005-oss.github.io/bible-theater-joshua/kids/images/josh14_v15.jpg
+https://bmhee6005-oss.github.io/bible-theater-joshua/kids/audio/josh14_v15.mp3
 ```
 
-- 여호수아 6장~13장도 같은 규칙입니다: `https://bmhee6005-oss.github.io/bible-theater-joshua/adult/images/josh06_v1.jpg` ~ `josh06_v27.jpg`, `josh07_v1.jpg` ~ `josh07_v26.jpg`, `josh08_v1.jpg` ~ `josh08_v35.jpg`, `josh09_v1.jpg` ~ `josh09_v27.jpg`, `josh10_v1.jpg` ~ `josh10_v43.jpg`, `josh11_v1.jpg` ~ `josh11_v23.jpg`, `josh12_v1.jpg` ~ `josh12_v24.jpg`, `josh13_v1.jpg` ~ `josh13_v33.jpg`
+- 여호수아 6장~14장도 같은 규칙입니다: `https://bmhee6005-oss.github.io/bible-theater-joshua/adult/images/josh06_v1.jpg` ~ `josh06_v27.jpg`, `josh07_v1.jpg` ~ `josh07_v26.jpg`, `josh08_v1.jpg` ~ `josh08_v35.jpg`, `josh09_v1.jpg` ~ `josh09_v27.jpg`, `josh10_v1.jpg` ~ `josh10_v43.jpg`, `josh11_v1.jpg` ~ `josh11_v23.jpg`, `josh12_v1.jpg` ~ `josh12_v24.jpg`, `josh13_v1.jpg` ~ `josh13_v33.jpg`, `josh14_v1.jpg` ~ `josh14_v15.jpg`
 - 성경전서 개역한글판 · 재단법인 대한성서공회 (저작권 만료, 퍼블릭 도메인)
